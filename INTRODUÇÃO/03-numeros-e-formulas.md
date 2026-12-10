@@ -2,27 +2,37 @@
 
 Não tente decorar tudo de uma vez. Primeiro entenda o que cada número responde e quais informações entram no cálculo. As fórmulas abaixo são versões introdutórias; regulamento, contrato, edital ou metodologia podem definir detalhes diferentes.
 
+**Como estudar este capítulo:** para cada fórmula, faça três perguntas — "que pergunta ela responde?", "quais dados entram?", "onde ela pode me enganar?". Refaça os exemplos com outros números. A prova cobra interpretação do resultado tanto quanto a conta.
+
 ## 3.1 Retorno: quanto mudou meu dinheiro?
 
 Se você compra uma cota por R$ 100 e depois ela vale R$ 110, a valorização foi R$ 10, ou 10% sobre o preço inicial:
 
 $$Retorno=\frac{Preço\ final-Preço\ inicial}{Preço\ inicial}.$$
 
+Passo a passo: $(110 - 100) / 100 = 0{,}10 = 10\%$.
+
 Se durante o período recebeu R$ 5 de distribuição, o retorno total simplificado é 15%: R$ 10 de valorização + R$ 5 recebidos, divididos pelos R$ 100 iniciais. Na vida real, considere datas, reinvestimento, impostos, custos e a origem da distribuição.
 
+Três variações do conceito que a prova adora confundir:
+
 - **Retorno nominal** não desconta inflação.
-- **Retorno real** tenta medir ganho de poder de compra: \((1+r_{nominal})/(1+inflação)-1\).
-- **Retorno acumulado** soma o efeito de vários períodos compostos; retorno anualizado converte a um ritmo anual equivalente. Não confunda os dois.
+- **Retorno real** tenta medir ganho de poder de compra: \((1+r_{nominal})/(1+inflação)-1\). Exemplo: rendimento de 10% com inflação de 6% dá retorno real de \((1{,}10/1{,}06)-1 \approx 3{,}77\%\) — e não 4%, como a subtração simples sugeriria. A diferença parece pequena, mas em bases grandes e prazos longos ela importa.
+- **Retorno acumulado** soma o efeito de vários períodos compostos; retorno anualizado converte a um ritmo anual equivalente. Não confunda os dois: render 21% em 2 anos não é "21% ao ano" — é cerca de 10% ao ano composto.
 
 ## 3.2 Juros compostos: o rendimento também rende
 
 Com R$ 100 investidos a 10% por ano, sem saques, custos, impostos ou risco:
 
 - ao fim de 1 ano: R$ 110;
-- ao fim de 2 anos: R$ 121, pois 10% incide sobre R$ 110;
+- ao fim de 2 anos: R$ 121, pois 10% incide sobre R$ 110 (os R$ 10 de juros do primeiro ano também passam a render);
 - ao fim de 3 anos: R$ 133,10.
 
 A fórmula geral é \(VF=VP(1+i)^n\): VF é valor futuro, VP é valor presente, i é taxa por período e n é quantidade de períodos. Taxa mensal deve ser comparada com prazo mensal; anual com prazo anual.
+
+**Confusão comum — taxa mensal vs. anual:** 1% ao mês **não** é 12% ao ano em juros compostos; é \((1{,}01)^{12}-1 \approx 12{,}68\%\). Na direção contrária, 12% ao ano equivalem a aproximadamente 0,95% ao mês, e não 1%. A prova cobra essa equivalência — memorize a lógica: compostos se multiplicam via potência, não via soma.
+
+**Intuição poderosa:** o tempo é o ingrediente mais forte dos juros compostos. Quem investe R$ 500/mês a 1% ao mês por 30 anos acumula muito mais do que quem investe o dobro por 15 anos — começar cedo vale mais do que aportar muito.
 
 ## 3.3 Valor presente: comparar dinheiro de datas diferentes
 
@@ -32,13 +42,21 @@ $$VP=\frac{VF}{(1+i)^n}.$$
 
 A **taxa de desconto** representa o retorno exigido para esperar e assumir riscos naquele cálculo. Quanto maior a taxa ou mais distante o pagamento, menor tende a ser o valor presente.
 
+**Exemplo resolvido:** qual é o valor presente de R$ 121 recebidos daqui a 2 anos, com taxa de 10% ao ano?
+
+$$VP=\frac{121}{(1{,}10)^2}=\frac{121}{1{,}21}=R\$100.$$
+
+Repare na simetria: valor presente é juros compostos "de trás para frente". Se você domina \(VF=VP(1+i)^n\), domina a versão inversa também.
+
 ## 3.4 Título de renda fixa, taxa e preço
 
 Imagine um título que pagará R$ 110 em um ano. Se a taxa usada pelo mercado for 10%, vale perto de R$ 100 hoje. Se a taxa subir para 20%, o mesmo R$ 110 vale cerca de R$ 91,67:
 
-$$Preço=\frac{Pagamento\ futuro}{1+taxa}.$$
+$$Preço=\frac{Pagamento\ futuro}{1+taxa}=\frac{110}{1{,}20}\approx R\$91{,}67.$$
 
-Por isso, um título com pagamentos fixos pode cair de preço quando as taxas de mercado sobem. “Renda fixa” descreve como os pagamentos são definidos; não significa preço imóvel nem retorno garantido em qualquer data de venda.
+Por isso, um título com pagamentos fixos pode cair de preço quando as taxas de mercado sobem. "Renda fixa" descreve como os pagamentos são definidos; não significa preço imóvel nem retorno garantido em qualquer data de venda.
+
+**Regra mental essencial:** taxa sobe $\rightarrow$ preço de título pré-fixado cai; taxa cai $\rightarrow$ preço sobe. É uma gangorra. Isso explica por que o extrato de um investidor em títulos públicos pré-fixados oscila mesmo sem nenhuma inadimplência — é a marcação a mercado trabalhando.
 
 ## 3.5 Duration: sensibilidade dos títulos a juros
 
@@ -46,26 +64,32 @@ Duration resume, de forma aproximada, a sensibilidade do preço de um título a 
 
 $$\frac{\Delta Preço}{Preço}\approx-Duration\ modificada\times\Delta taxa.$$
 
-- Duration maior costuma significar maior sensibilidade a juros.
+**Exemplo numérico:** título com duration modificada 5 e preço R$ 1.000. Se a taxa sobe 0,5 ponto percentual (Δtaxa = 0,005), a queda estimada é \(5 \times 0{,}005 = 2{,}5\%\), ou seja, o preço vai a aproximadamente R$ 975.
+
+- Duration maior costuma significar maior sensibilidade a juros — títulos longos e com cupons baixos têm duration maior.
 - O sinal negativo expressa a relação inversa: taxa sobe, preço tende a cair.
-- É aproximação para movimentos pequenos e relativamente simples da curva; não prevê toda oscilação.
-- Duration não é a data de vencimento, embora ambas sejam medidas de tempo relacionadas aos fluxos.
+- É aproximação para movimentos pequenos e relativamente simples da curva; não prevê toda oscilação (para isso existe a convexidade, estudada no material técnico).
+- Duration não é a data de vencimento, embora ambas sejam medidas de tempo relacionadas aos fluxos: duration é o "prazo médio ponderado" dos recebimentos.
 
 ## 3.6 Spread: a diferença adicional
 
 Se um título público de referência paga 10% e uma empresa oferece 13% em prazo comparável, a diferença de 3 pontos percentuais é uma aproximação de spread. Ele pode compensar risco de crédito, dificuldade de revenda, incerteza e condições de oferta e demanda. Spread maior não significa automaticamente que o investimento é melhor: pode sinalizar risco maior.
 
+**Como ler:** pense no spread como o "prêmio" que o mercado cobra para emprestar a alguém mais arriscado. Um banco gigante emite a CDI + 0,5%; uma empresa em dificuldade pode precisar oferecer CDI + 6%. A diferença entre os dois spreads é o preço do risco percebido.
+
 ## 3.7 Risco, volatilidade, Sharpe e VaR
 
-**Volatilidade** resume a oscilação dos retornos históricos ou estimados. Não informa sozinha a chance de default, a liquidez ou o tamanho de uma perda extrema.
+**Volatilidade** resume a oscilação dos retornos históricos ou estimados — tecnicamente, o desvio-padrão dos retornos. Dois fundos com o mesmo retorno médio podem ter perfis muito diferentes: um que sobe e desce suavemente e outro em montanha-russa. A volatilidade mede essa "agitação". Não informa sozinha a chance de default, a liquidez ou o tamanho de uma perda extrema.
 
-O **índice de Sharpe** responde: “quanto retorno acima de uma referência livre de risco houve para cada unidade de oscilação?”
+O **índice de Sharpe** responde: "quanto retorno acima de uma referência livre de risco houve para cada unidade de oscilação?"
 
 $$Sharpe=\frac{Retorno\ da\ carteira-Taxa\ de\ referência}{Volatilidade\ da\ carteira}.$$
 
+**Exemplo numérico:** carteira rendeu 15%, a taxa livre de risco foi 10% e a volatilidade, 10%. Sharpe $= (15 - 10) / 10 =$ **0,5**. Outra carteira rendeu 14% com volatilidade 5%: Sharpe $= (14 - 10) / 5 =$ **0,8** — rendeu menos no total, mas "entregou" mais retorno por unidade de risco.
+
 Maior Sharpe histórico pode ser interessante para comparação coerente, mas não garante melhor investimento futuro. Janelas, frequência, custos e formato dos retornos mudam a leitura.
 
-**VaR** é uma estimativa de quantil. Se o VaR de um dia a 99% é R$ 1 milhão, o modelo estima que, em 99 de cada 100 dias comparáveis, a perda não ultrapassaria esse valor. Isso não diz quanto se pode perder no 1% restante. O resultado depende do modelo e dos dados. **ES (Expected Shortfall)** tenta resumir perdas médias para além do quantil; cenários de estresse ajudam a imaginar eventos extremos.
+**VaR** é uma estimativa de quantil. Se o VaR de um dia a 99% é R$ 1 milhão, o modelo estima que, em 99 de cada 100 dias comparáveis, a perda não ultrapassaria esse valor. Isso não diz quanto se pode perder no 1% restante — pode ser pouco mais que R$ 1 milhão ou uma catástrofe. O resultado depende do modelo e dos dados. **ES (Expected Shortfall)** tenta resumir perdas médias para além do quantil; cenários de estresse ajudam a imaginar eventos extremos que os dados históricos nunca viram.
 
 ## 3.8 EBITDA: resultado operacional não é dinheiro no bolso
 
@@ -73,16 +97,20 @@ EBITDA é uma medida de resultado antes de juros, impostos, depreciação e amor
 
 Uma empresa pode mostrar EBITDA positivo e continuar sem caixa para pagar dívida se tiver de investir muito em máquinas (**CAPEX**), pagar impostos, financiar clientes ou quitar juros e principal. **OPEX** são gastos da operação cotidiana, como energia e equipe.
 
+**Exemplo didático:** uma empresa tem receita de R$ 1.000, OPEX de R$ 600, resultando em EBITDA de R$ 400. Mas ela paga R$ 100 de juros, R$ 80 de impostos e precisa reinvestir R$ 300 em máquinas. Sobra apenas R$ -80 de caixa livre. EBITDA "bonito", caixa apertado — por isso analistas olham o fluxo de caixa completo, não só o EBITDA.
+
 ## 3.9 VPL/NPV e TIR/IRR: vale a pena investir?
 
 - **VPL (valor presente líquido / NPV):** traz pagamentos futuros para o valor de hoje e subtrai o investimento inicial. VPL positivo diz que o projeto supera a taxa de desconto adotada, nas premissas usadas.
 - **TIR (taxa interna de retorno / IRR):** taxa que faria o VPL ficar zero. É um percentual útil, mas pode ser enganoso quando os fluxos alternam sinais, os projetos têm escalas diferentes ou o dinheiro entra em datas muito diferentes.
 
-Exemplo: você paga R$ 100 hoje e recebe R$ 60 no fim de cada um dos próximos dois anos. Com taxa de desconto de 10%:
+Exemplo resolvido: você paga R$ 100 hoje e recebe R$ 60 no fim de cada um dos próximos dois anos. Com taxa de desconto de 10%:
 
-$$VPL=-100+\frac{60}{1{,}10}+\frac{60}{1{,}10^2}\approx R\$4{,}13.$$
+$$VPL=-100+\frac{60}{1{,}10}+\frac{60}{1{,}10^2}=-100+54{,}55+49{,}59\approx R\$4{,}13.$$
 
-Nesse cenário simplificado, o VPL é positivo. A conclusão só vale se a taxa, as datas e os pagamentos forem razoáveis.
+Nesse cenário simplificado, o VPL é positivo — o projeto "paga" a taxa de 10% e ainda sobra R$ 4,13 em valor de hoje. A conclusão só vale se a taxa, as datas e os pagamentos forem razoáveis.
+
+**Regra de decisão didática:** VPL $> 0$ $\rightarrow$ o projeto cria valor; VPL $< 0$ $\rightarrow$ destrói; TIR $>$ taxa exigida $\rightarrow$ atrativo. Quando VPL e TIR divergirem (projetos de tamanhos ou prazos diferentes), o VPL costuma ser a medida mais confiável.
 
 ## 3.10 WACC: custo médio do dinheiro da empresa
 
@@ -90,7 +118,13 @@ Uma empresa financia seus projetos com capital dos sócios e dinheiro emprestado
 
 $$WACC=\frac{E}{D+E}K_e+\frac{D}{D+E}K_d(1-T).$$
 
-E representa capital próprio, D dívida, \(K_e\) custo do capital próprio, \(K_d\) custo da dívida e T a alíquota de imposto adotada quando há benefício fiscal aplicável. A fórmula exige premissas coerentes; não é uma taxa universal pronta para copiar.
+E representa capital próprio, D dívida, \(K_e\) custo do capital próprio, \(K_d\) custo da dívida e T a alíquota de imposto adotada quando há benefício fiscal aplicável (juros deduzem imposto, dividendos não — por isso a dívida entra "mais barata"). A fórmula exige premissas coerentes; não é uma taxa universal pronta para copiar.
+
+**Exemplo numérico:** empresa com 60% de capital próprio (\(K_e\) = 15%) e 40% de dívida (\(K_d\) = 10%), imposto de 34%:
+
+$$WACC=0{,}60\times15\%+0{,}40\times10\%\times(1-0{,}34)=9\%+2{,}64\%=11{,}64\%.$$
+
+Interpretação: para criar valor, os projetos dessa empresa precisam render mais que 11,64% ao ano. O WACC é a taxa de desconto típica para descontar o FCFF.
 
 ## 3.11 FCFF e FCFE: para quem sobra o caixa?
 
@@ -103,13 +137,15 @@ $$FCFF=EBIT(1-T)+Depreciação\ e\ amortização-CAPEX-\Delta Capital\ de\ giro.
 
 A definição exata de impostos, investimento e capital de giro depende do modelo financeiro usado.
 
+**Como memorizar:** FCFF é "o caixa antes de pagar quem financiou" — serve para valuar a firma inteira. FCFE é "o caixa depois dos credores" — serve para valuar a participação dos sócios. Daí os pares de cálculo: FCFF se compara ao WACC; FCFE, ao custo do equity.
+
 ## 3.12 DSCR: há caixa para pagar a dívida?
 
 O **DSCR** compara o caixa disponível para pagar a dívida com o pagamento exigido no período:
 
 $$DSCR=\frac{Caixa\ disponível\ para\ serviço\ da\ dívida}{Juros+principal\ devidos}.$$
 
-Se há R$ 120 de caixa e R$ 100 de pagamento da dívida, DSCR = 1,20x. Naquela definição e naquele período, há R$ 1,20 de caixa para cada R$ 1,00 devido. Abaixo de 1,00x, o caixa calculado não cobre o pagamento. Cada contrato pode definir os itens incluídos de maneira específica.
+Se há R$ 120 de caixa e R$ 100 de pagamento da dívida, DSCR = 1,20x. Naquela definição e naquele período, há R$ 1,20 de caixa para cada R$ 1,00 devido — uma "folga" de 20%. Abaixo de 1,00x, o caixa calculado não cobre o pagamento. Cada contrato pode definir os itens incluídos de maneira específica e exigir um DSCR mínimo (covenant) — por exemplo, 1,20x — sob pena de consequências contratuais.
 
 ## 3.13 Resumo: a pergunta que cada medida tenta responder
 
@@ -125,3 +161,12 @@ Se há R$ 120 de caixa e R$ 100 de pagamento da dívida, DSCR = 1,20x. Naquela d
 | WACC | Qual custo médio das fontes de financiamento da empresa? |
 | FCFF/FCFE | Quanto caixa existe para todos os financiadores ou para os acionistas? |
 | DSCR | O caixa projetado cobre o pagamento da dívida? |
+
+## 3.14 Erros comuns de quem está começando
+
+1. **Somar taxas de períodos compostos** — 1% a.m. $\times$ 12 $\neq$ taxa anual correta.
+2. **Confundir retorno acumulado com anualizado** — 30% em 3 anos $\approx$ 9,14% a.a.
+3. **Usar taxa mensal com prazo anual na mesma fórmula** — sempre alinhe as unidades.
+4. **Achar que VPL negativo significa "prejuízo contábil"** — significa que o retorno não supera a taxa exigida; o projeto pode ter lucro contábil e ainda assim VPL negativo.
+5. **Ler EBITDA como caixa disponível** — faltam CAPEX, impostos, juros e giro.
+6. **Esquecer que duration é aproximação** — para grandes movimentos de taxa, o erro cresce.
