@@ -1,6 +1,8 @@
 # Introdução ao mercado de investimentos
 
-Este é o ponto de partida para quem ainda não trabalha no mercado financeiro. A ideia é traduzir o vocabulário que aparece nos materiais de **CFG**, **CGE** e **CGA** antes de exigir que você decore fórmulas ou regras.
+Este é o ponto de partida para quem ainda não trabalha no mercado financeiro — ou para quem trabalha, mas nunca parou para organizar o vocabulário. A ideia é traduzir os conceitos que aparecem nos materiais de **CFG**, **CGE** e **CGA** antes de exigir que você decore fórmulas ou regras.
+
+Você não precisa saber nada de finanças para começar. Os capítulos assumem conhecimento zero e constroem o vocabulário em camadas: primeiro a lógica do sistema (quem tem dinheiro, quem precisa, quem conecta), depois os termos, depois as contas — cada fórmula vem acompanhada de exemplo numérico resolvido passo a passo e dos erros mais comuns de quem está começando.
 
 ## As certificações ANBIMA em um panorama
 
