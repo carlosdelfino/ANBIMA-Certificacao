@@ -51,6 +51,7 @@ Antes da lista A–Z, três confusões clássicas de quem começa:
 - **ETF:** fundo negociado em bolsa que busca acompanhar um índice ou uma estratégia. Comprar uma cota dá exposição à carteira do fundo, não necessariamente a cada ativo de forma direta.
 - **EBITDA:** medida de resultado operacional antes de juros, impostos, depreciação e amortização. Ajuda a comparar operações, mas não mostra todo o dinheiro que sobra no caixa — ver capítulo 3.
 - **ESG / ASG:** temas ambientais, sociais e de governança considerados na análise de empresas ou investimentos. O uso do rótulo precisa ser explicado e apoiado por critérios.
+- **Expected Shortfall (ES):** medida de risco que estima a perda média esperada nos cenários piores que o limite do VaR. Se o VaR diz "a perda não passa de X em 99% dos dias", o ES tenta responder "e quando passa, quanto perde em média?". Complementa o VaR exatamente onde ele é cego — ver [capítulo 3](03-numeros-e-formulas.md#37-risco-volatilidade-sharpe-e-var).
 - **Fator de risco:** variável que pode afetar preço ou retorno, como juros, inflação, câmbio, crédito ou preço de commodities.
 - **Fato relevante:** informação importante sobre emissor ou ativo, cuja divulgação segue regras do mercado.
 - **Fiduciário:** relacionado ao dever de agir com cuidado e lealdade na função exercida. "Administrador fiduciário" é um papel regulado na estrutura de fundos — o termo remete a "fideicomiso", a confiança depositada em quem administra recursos alheios.
