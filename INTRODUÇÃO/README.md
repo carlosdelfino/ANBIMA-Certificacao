@@ -4,9 +4,29 @@ Este é o ponto de partida para quem ainda não trabalha no mercado financeiro �
 
 Você não precisa saber nada de finanças para começar. Os capítulos assumem conhecimento zero e constroem o vocabulário em camadas: primeiro a lógica do sistema (quem tem dinheiro, quem precisa, quem conecta), depois os termos, depois as contas — cada fórmula vem acompanhada de exemplo numérico resolvido passo a passo e dos erros mais comuns de quem está começando.
 
+## Para quem é este material
+
+Este material foi escrito para três perfis de leitor:
+
+- **Quem nunca investiu** e quer entender o que acontece quando alguém "aplica dinheiro" — o que é uma cota, um título, uma ação, e por que existem tantos nomes.
+- **Quem quer trabalhar no mercado** (bancos, gestoras, corretoras, administradoras de fundos) e precisa da base conceitual antes da prova de certificação.
+- **Quem já trabalha na área** mas veio de outra formação — tecnologia, direito, administração — e precisa preencher lacunas de vocabulário financeiro.
+
+Se você se encaixa em qualquer um deles, a regra é a mesma: leia devagar, refaça os exemplos e não pule os "porquês". Velocidade aqui é inimiga de entendimento.
+
+## O que você vai aprender em cada capítulo
+
+| Capítulo | Pergunta que ele responde | O que você sai sabendo fazer |
+|---|---|---|
+| 1 — Primeiros passos | Por que existe mercado financeiro? | Desenhar quem põe dinheiro, quem recebe e quem conecta os dois lados |
+| 2 — Glossário | O que significam os termos? | Traduzir qualquer sigla dos materiais técnicos para linguagem comum |
+| 3 — Números e fórmulas | Como medir retorno, risco e preço? | Refazer contas básicas de investimento e entender o que cada indicador mede |
+| 4 — Fundos e estruturas | Como o dinheiro é organizado em veículos? | Explicar como funciona FII, FIP, FIP-IE, FIDC e FI-Infra |
+| 5 — Tecnologia e roteiro | O que muda com tokenização? | Avaliar o que um token prova — e o que ele não prova — e planejar seus estudos |
+
 ## As certificações ANBIMA em um panorama
 
-A ANBIMA oferece três certificações na trilha de gestão de recursos:
+A ANBIMA (Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais) é a entidade que representa e autorregula boa parte do mercado de capitais brasileiro — bancos de investimento, gestoras de recursos, corretoras e distribuidoras. Ela oferece três certificações na trilha de gestão de recursos:
 
 | Certificação | O que habilita | Pré-requisito | Prova |
 |---|---|---|---|
@@ -14,7 +34,7 @@ A ANBIMA oferece três certificações na trilha de gestão de recursos:
 | **CGA** | Gestão de fundos de renda fixa, ações, cambiais, multimercados e índices | CFG aprovada | 60 questões, 3 h 30 min, aprovação ≥ 70% |
 | **CGE** | Gestão de fundos estruturados (FIDC, FII, FIP) | CFG aprovada | 60 questões, 3 h 30 min, aprovação ≥ 70% |
 
-A **CFG** não é obrigatória para nenhuma função, mas é diferencial para quem quer trilhar carreira em gestão de recursos de terceiros. Todas têm validade de três anos e exigem atualização.
+A **CFG** não é obrigatória para nenhuma função, mas é diferencial para quem quer trilhar carreira em gestão de recursos de terceiros — é a "certidão de alfabetização financeira" que o mercado reconhece. Todas têm validade de três anos e exigem atualização.
 
 ### Como funciona a prova CFG
 
@@ -42,7 +62,14 @@ A **CFG** não é obrigatória para nenhuma função, mas é diferencial para qu
 | Ética e autorregulação | 8–12% |
 | Legislação e regulação | 8–12% |
 
-> **Dica para quem está começando:** os temas em negrito têm maior peso. Mercados/instrumentos e alocação de ativos juntos representam até 34% da prova. Ética, autorregulação e legislação somam até 24%. Não os subestime.
+> **Dica para quem está começando:** os temas em negrito têm maior peso. Mercados/instrumentos e alocação de ativos juntos representam até 34% da prova. Ética, autorregulação e legislação somam até 24%. Não os subestime — são temas de "estudo, não de cálculo", e é onde muita gente com boa base técnica tropeça.
+
+## Como estudar este material (método em 4 passos)
+
+1. **Leia sem pressa.** Cada capítulo foi escrito para ser lido em uma sentada de 30 a 60 minutos.
+2. **Refaça os exemplos.** Troque os números e refaça as contas à mão — é assim que a fórmula sai do papel.
+3. **Explique em voz alta.** Se você não consegue explicar um conceito sem usar a sigla dele, ainda não aprendeu — volte ao trecho.
+4. **Consulte o glossário sempre.** Encontrou termo desconhecido? Pare, consulte o capítulo 2, volte ao texto. Não acumule dúvidas.
 
 ## Comece por aqui
 

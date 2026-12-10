@@ -2,9 +2,11 @@
 
 Este capítulo desmonta, peça por peça, os principais veículos coletivos do mercado brasileiro. A lógica é sempre a mesma — e é a mesma das cinco perguntas do capítulo 1: de onde vem o dinheiro, para onde ele vai, quem decide, quem guarda, como o cotista entra e sai. Se você souber responder isso para cada tipo de fundo, domina a matéria.
 
+Uma forma de ler este capítulo: cada tipo de fundo é a mesma máquina — cotas, regulamento, prestadores — alimentada por uma matéria-prima diferente. O FII "come" imóveis, o FIP "come" empresas, o FIDC "come" direitos de receber. Entenda a matéria-prima e você entende o fundo.
+
 ## 4.1 Como um fundo organiza o investimento
 
-Um fundo reúne investidores, emite cotas e compra ativos. O regulamento explica objetivo, estratégia, riscos, custos, prazos e direitos — é o "contrato social" do fundo. A carteira pertence ao patrimônio da classe do fundo conforme a estrutura legal; o cotista tem cotas, não a propriedade direta de uma fração de cada imóvel ou crédito.
+Um fundo reúne investidores, emite cotas e compra ativos. O regulamento explica objetivo, estratégia, riscos, custos, prazos e direitos — é o "contrato social" do fundo, o documento que todo cotista deveria ler antes de aplicar. A carteira pertence ao patrimônio da classe do fundo conforme a estrutura legal; o cotista tem cotas, não a propriedade direta de uma fração de cada imóvel ou crédito.
 
 ```mermaid
 flowchart LR
@@ -27,7 +29,7 @@ Os participantes prestam serviços diferentes. Os deveres detalhados dependem da
 4. **Distribuição:** resultados são pagos conforme o regulamento (rendimentos, amortizações).
 5. **Saída:** resgate (fundos abertos), venda da cota em bolsa ou liquidação do fundo (fundos fechados).
 
-**Custos que o cotista paga, direta ou indiretamente:** taxa de administração, taxa de gestão, taxa de performance (sobre o que exceder o benchmark, quando prevista), custos de custódia, auditoria, escrituração e despesas operacionais. Eles saem do patrimônio do fundo — ou seja, do retorno do cotista. Compare sempre taxas com a complexidade real da estratégia.
+**Custos que o cotista paga, direta ou indiretamente:** taxa de administração, taxa de gestão, taxa de performance (sobre o que exceder o benchmark, quando prevista), custos de custódia, auditoria, escrituração e despesas operacionais. Eles saem do patrimônio do fundo — ou seja, do retorno do cotista. Um fundo que cobra 2% ao ano precisa render 2% a mais só para empatar com o barato. Compare sempre taxas com a complexidade real da estratégia.
 
 ## 4.2 FII: imóveis e renda imobiliária
 
@@ -35,8 +37,8 @@ Os participantes prestam serviços diferentes. Os deveres detalhados dependem da
 
 Na prática, os FIIs costumam ser agrupados em dois grandes estilos:
 
-- **FII "de tijolo":** dono de imóveis físicos — galpões logísticos, lajes corporativas, shoppings, hospitais. A renda vem principalmente de aluguéis. O risco principal: imóvel vazio (vacância), locatário inadimplente e imóvel desvalorizado.
-- **FII "de papel":** dono de recebíveis imobiliários — títulos de dívida lastreados no setor, como CRIs. A renda vem dos juros e amortizações desses créditos. O risco principal: o devedor não pagar e a garantia não cobrir.
+- **FII "de tijolo":** dono de imóveis físicos — galpões logísticos, lajes corporativas, shoppings, hospitais, agências bancárias. A renda vem principalmente de aluguéis. O risco principal: imóvel vazio (vacância), locatário inadimplente e imóvel desvalorizado. É como ser dono de uma fração de um prédio inteiro sem precisar administrar nada.
+- **FII "de papel":** dono de recebíveis imobiliários — títulos de dívida lastreados no setor, como CRIs (Certificados de Recebíveis Imobiliários). A renda vem dos juros e amortizações desses créditos. O risco principal: o devedor não pagar e a garantia não cobrir. É como ser "o banco" que financiou os imóveis dos outros.
 
 Um fundo de imóveis alugados pode receber aluguéis e pagar despesas do imóvel. Um fundo que compra recebíveis imobiliários se expõe a pagamentos de devedores e às garantias dos créditos. Muitos fundos combinam estratégias.
 
@@ -50,17 +52,17 @@ Termos comuns:
 
 Riscos comuns incluem vacância, inadimplência de locatário/devedor, despesas e obras, juros, concentração e baixa liquidez da cota.
 
-**Exemplo didático:** um FII comprou um galpão por R$ 100 milhões, alugado por R$ 750 mil/mês. A receita anual bruta é R$ 9 milhões. Após despesas do imóvel (R$ 1 milhão), o NOI é R$ 8 milhões — cap rate implícito de 8%. Se o locatário sai e o galpão fica 1 ano vazio, o NOI despenca e a cota tende a cair — mesmo sem nenhuma "notícia" no noticiário.
+**Exemplo didático:** um FII comprou um galpão por R$ 100 milhões, alugado por R$ 750 mil/mês. A receita anual bruta é R$ 9 milhões. Após despesas do imóvel (R$ 1 milhão), o NOI é R$ 8 milhões — cap rate implícito de 8%. Se o locatário sai e o galpão fica 1 ano vazio, o NOI despenca e a cota tende a cair — mesmo sem nenhuma "notícia" no noticiário. O imóvel continua lá, o tijolo continua de pé; o que mudou foi a promessa de caixa.
 
 ## 4.3 FIP: participação em empresas
 
 **FIP** significa Fundo de Investimento em Participações. Ele pode investir em empresas e participações elegíveis segundo as normas e o regulamento — tipicamente empresas fechadas (não listadas em bolsa), às vezes listadas. O objetivo pode ser ajudar a empresa a crescer ou reorganizar operações e, no futuro, vender a participação ou obter outra forma de saída.
 
-O modelo mental do private equity é diferente do "comprar e esperar": o gestor costuma ter assento no conselho, participar de decisões estratégicas e executar um plano de valor — profissionalizar gestão, cortar custos, fazer aquisições. O ganho vem da transformação, não só da passagem do tempo.
+O modelo mental do private equity é diferente do "comprar e esperar": o gestor costuma ter assento no conselho, participar de decisões estratégicas e executar um plano de valor — profissionalizar gestão, cortar custos, fazer aquisições, preparar a empresa para venda. O ganho vem da transformação, não só da passagem do tempo. É como comprar uma casa velha, reformá-la e vendê-la — só que a "casa" é uma empresa e a "reforma" leva anos.
 
 Como empresas não listadas podem não ter um preço observado diariamente, o valor estimado da participação depende de avaliações e premissas. A saída pode demorar anos — fundos de FIP frequentemente têm prazo de 8 a 12 anos. **MOIC** resume quanto se recebeu em relação ao capital investido; **TIR** também considera quando cada aporte e recebimento aconteceu. Um MOIC de 2,5x em 10 anos equivale a uma TIR de aproximadamente 9,6% ao ano — bom, não espetacular. Sempre leia os dois juntos.
 
-Termos de remuneração de gestores podem incluir **hurdle** (retorno mínimo previsto — ex.: cotista recebe primeiro até IPCA + 6%), **carry** (parcela variável do gestor sobre resultados acima do hurdle — ex.: 20%) e outros ajustes contratuais. Não assuma que todos os FIPs usam a mesma estrutura.
+Termos de remuneração de gestores podem incluir **hurdle** (retorno mínimo previsto — ex.: cotista recebe primeiro até IPCA + 6%), **carry** (parcela variável do gestor sobre resultados acima do hurdle — ex.: 20%) e outros ajustes contratuais. A lógica: o cotista recebe primeiro um retorno mínimo; só depois o gestor participa do excedente. Não assuma que todos os FIPs usam a mesma estrutura.
 
 ## 4.4 FIP-IE: participações em projetos de infraestrutura
 
@@ -68,9 +70,11 @@ Termos de remuneração de gestores podem incluir **hurdle** (retorno mínimo pr
 
 **Por que infraestrutura é um capítulo à parte?** Porque o risco muda de natureza conforme a fase:
 
-1. **Desenvolvimento/construção:** obra pode atrasar, custar mais que o previsto, enfrentar licenciamento ambiental ou problemas de terreno. Nessa fase o projeto consome caixa e não gera receita.
+1. **Desenvolvimento/construção:** obra pode atrasar, custar mais que o previsto, enfrentar licenciamento ambiental ou problemas de terreno. Nessa fase o projeto consome caixa e não gera receita — é o período mais perigoso para o investidor.
 2. **Operação:** com o projeto funcionando, aparecem receitas — pedágio, tarifa de energia, disponibilidade contratual. O risco passa a ser de demanda, regulatório e operacional.
 3. **Saída:** a participação pode ser vendida para outro fundo, um investidor estratégico ou via abertura de capital.
+
+Um mesmo fundo pode ter vida muito diferente dependendo de quando entrou no projeto. Quem entra na construção assume mais risco — e espera mais retorno; quem entra na operação madura busca renda estável.
 
 Uma regra ou vantagem tributária nunca deve ser concluída só pelo nome do fundo. É preciso conferir lei vigente, elegibilidade do projeto e veículo, oferta, investidor, prazo e demais condições.
 
@@ -80,7 +84,7 @@ Uma regra ou vantagem tributária nunca deve ser concluída só pelo nome do fun
 
 **Como um FIDC nasce, passo a passo:**
 
-1. Uma empresa (o **originador**) vende a prazo e acumula duplicatas, carnês, aluguéis a receber.
+1. Uma empresa (o **originador**) vende a prazo e acumula duplicatas, carnês, aluguéis a receber — montanhas de "vou receber".
 2. Em vez de esperar meses para receber, ela cede esses créditos a um FIDC — antecipa o caixa hoje.
 3. O FIDC paga à vista (ou em condições pactuadas) e passa a ser o dono dos direitos.
 4. Os devedores finais pagam as parcelas; o dinheiro flui pelo "waterfall" do fundo até os cotistas.
@@ -137,7 +141,18 @@ Em **project finance**, a capacidade de o próprio projeto gerar caixa é centra
 
 Teste cenários: o que acontece se a obra atrasar, custar mais, o tráfego cair, houver revisão tarifária ou juros subirem? Essa é a essência da análise de project finance — o modelo sobrevive a um cenário ruim?
 
-## 4.9 Um roteiro para entender qualquer fundo
+## 4.9 Comparando os veículos: um mapa rápido
+
+| Veículo | Matéria-prima | De onde vem o retorno | Risco principal | Liquidez típica |
+|---|---|---|---|---|
+| FII de tijolo | Imóveis físicos | Aluguéis e valorização | Vacância, locatário, imóvel | Média (bolsa) |
+| FII de papel | Recebíveis imobiliários | Juros dos créditos | Inadimplência, garantia | Média (bolsa) |
+| FIP | Participações em empresas | Crescimento e venda da empresa | Avaliação, saída demorada | Baixa |
+| FIP-IE | Projetos de infraestrutura | Receita do projeto e venda | Obra, licença, regulatório | Baixa |
+| FIDC | Direitos creditórios | Pagamento dos devedores | Crédito, lastro, cobrança | Baixa a média |
+| FI-Infra | Ativos de infraestrutura | Juros e renda do setor | Crédito, juros, regulatório | Variável |
+
+## 4.10 Um roteiro para entender qualquer fundo
 
 1. Qual ativo o fundo compra?
 2. De onde vem o dinheiro que pode retornar ao cotista?
